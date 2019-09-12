@@ -1,6 +1,5 @@
 # Adding Campaigns and Coupons
 ***
-**Save campaign and coupon details** <br>
 <img src="https://i.ibb.co/SxqrBzf/Screenshot-85.png" alt="Screenshot-85" border="0"> <br>
 
 **Authorization** - _Admin token_ <br>
@@ -8,7 +7,7 @@
 ***
 **POST** `/api/v2/plugins/{PackageID}/custom-tables/Campaign/rows` <br> 
 
-**Save Campaign details to Campaign Custom Table** <br>
+# **Save Campaign details to Campaign Custom Table** <br>
 **Request Body** <br>
 `$campaign_details = array('CampaignName' => $campaign_name, 'LastUpdated' => $dates);` <br>
 `$url =  $baseUrl . '/api/v2/plugins/'. getPackageID() .'/custom-tables/Campaign/rows';` <br>
