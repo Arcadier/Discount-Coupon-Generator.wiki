@@ -8,6 +8,11 @@ The discount amount **will not affect the delivery cost**. <br>
 Discount will be reflected in the Buyer's Purchase History Details and the Merchant's Order History Details <br>
 
 <img src="https://i.ibb.co/wBdY7CK/Screenshot-78.png" alt="Screenshot-78" border="0">
+
+**Delivery 1**
+<img src="https://i.ibb.co/7zZnh8H/image-11.png" alt="image-11" border="0">
+**Delivery 2.0**
+<img src="https://i.ibb.co/YfQBXCz/image-10.png" alt="image-10" border="0">
 The Buyer will be able to key in the admin given coupon code in the Checkout Review page <br>
 Coupon input field will be above the "Total" field <br>
 
