@@ -17,7 +17,7 @@
 ***
 
 **Orders** - holds transactions with coupon <br>
-Added:  `DiscountPercentage` for **Orders** Custom table
+Added:  `DiscountPercentage` for **Orders** - String - Custom table
 ***
 
 <img src="https://i.ibb.co/BnmJfdw/Screenshot-84.png" alt="Screenshot-84" border="0"> <br>
